@@ -1,0 +1,11 @@
+factor,flag_value,appointments,no_show_rate_pct
+Alcoholism,0,107161,20.19
+Alcoholism,1,3360,20.15
+Any Disability (Handicap > 0),0,108282,20.23
+Any Disability (Handicap > 0),1,2239,18.09
+Diabetes,0,102578,20.36
+Diabetes,1,7943,18.0
+Hypertension,0,88720,20.9
+Hypertension,1,21801,17.3
+Scholarship (Welfare Aid),0,99660,19.8
+Scholarship (Welfare Aid),1,10861,23.74
