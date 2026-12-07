@@ -1,0 +1,6 @@
+discount_band,order_lines,share_of_lines_pct,total_sales,net_profit,profit_margin_pct,pct_lines_unprofitable,gross_profit_bleed,line_return_rate_pct
+0. 0% (Full Price),4798,48.01,1087908.47,320987.6,29.51,0.0,0.0,8.36
+1. 1-10% (Low),94,0.94,54369.35,9029.18,16.61,4.26,29.27,9.57
+2. 11-20% (Standard),3709,37.11,792152.89,91756.3,11.58,13.99,17586.77,8.12
+3. 21-40% (High),460,4.6,234137.9,-35817.47,-15.3,90.22,38956.65,5.65
+4. 41%+ (Deep),933,9.34,128632.25,-99558.59,-77.4,100.0,99558.59,6.75

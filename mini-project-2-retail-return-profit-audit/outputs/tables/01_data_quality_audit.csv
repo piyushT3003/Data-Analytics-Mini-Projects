@@ -1,0 +1,2 @@
+total_order_lines,unique_row_ids,unique_orders,raw_return_rows,deduplicated_returned_orders,null_postal_codes,invalid_ship_dates,loss_making_lines,min_order_date,max_order_date
+9994,9994,5009,800,296,11.0,0.0,1871.0,2015-01-03,2018-12-30

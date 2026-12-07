@@ -1,0 +1,2 @@
+order_lines,unique_orders,total_sales,net_profit,profit_margin_pct,returned_lines,returned_orders,order_return_rate_pct,line_return_rate_pct,returned_sales,returned_sales_pct,loss_making_lines,gross_profit_bleed
+9994,5009,2297200.86,286397.02,12.47,800.0,296,5.91,8.0,180504.28,7.86,1871.0,156131.29

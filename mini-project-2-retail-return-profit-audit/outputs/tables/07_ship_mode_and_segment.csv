@@ -1,0 +1,8 @@
+dimension,segment_value,unique_orders,order_return_rate_pct,profit_margin_pct
+Customer Segment,Corporate,1514,6.14,13.03
+Customer Segment,Consumer,2586,5.96,11.55
+Customer Segment,Home Office,909,5.39,14.03
+Ship Mode,Same Day,264,7.2,12.38
+Ship Mode,First Class,787,6.86,13.93
+Ship Mode,Second Class,964,5.71,12.51
+Ship Mode,Standard Class,2994,5.61,12.08

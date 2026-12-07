@@ -7,3 +7,4 @@ A collection of real-world, traditional data analytics mini projects focused on 
 | # | Project | Real-World Problem | Stack | Folder |
 |---|---|---|---|---|
 | 1 | **Clinic Appointment No-Show Reduction Analysis** | Reducing missed outpatient clinic visits via lead-time & stratified SMS scheduling rules (`110,527` records) | DuckDB SQL, Python (`pandas`, `scipy`, `matplotlib`) | [mini-project-1-clinic-no-show-analysis](./mini-project-1-clinic-no-show-analysis) |
+| 2 | **Retail Return Rate & Profit-Bleed Audit** | Stopping margin collapse from `21%+` discounting, fan-out join errors, and high regional return rates (`9,994` order lines) | DuckDB SQL, Python (`pandas`, `scipy`, `matplotlib`, `openpyxl`) | [mini-project-2-retail-return-profit-audit](./mini-project-2-retail-return-profit-audit) |

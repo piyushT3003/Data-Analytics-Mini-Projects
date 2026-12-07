@@ -1,0 +1,11 @@
+state,region,unique_orders,returned_orders,order_return_rate_pct,returned_sales,net_profit
+California,West,1021,127,12.44,64917.69,76381.39
+Washington,West,256,29,11.33,25067.77,33402.65
+New York,East,562,16,2.85,22391.12,74038.55
+Texas,Central,487,17,3.49,9198.73,-25729.36
+Ohio,East,236,9,3.81,6676.02,-16971.38
+Arizona,West,108,9,8.33,6015.77,-3427.92
+Colorado,West,79,9,11.39,5432.31,-6527.86
+Tennessee,South,91,5,5.49,4301.88,-5341.69
+Massachusetts,East,62,4,6.45,4176.25,6785.5
+Pennsylvania,East,288,5,1.74,3761.65,-15559.96
