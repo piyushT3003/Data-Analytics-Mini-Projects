@@ -1,0 +1,16 @@
+department,sr_type,open_tickets,share_of_backlog_pct,min_age_days,median_age_days,max_age_days
+Austin Development Services,DSD - Request Code Officer,246,44.32,37,49.0,67
+Austin Police,APD - Vehicle Abatement Report,64,11.53,38,50.0,67
+Austin Transportation and Public Works,TPW - Road Markings/Striping - Maintenance,53,9.55,38,49.0,66
+Austin Transportation and Public Works,TPW - Traffic Sign New,34,6.13,38,49.5,66
+Austin Parks and Recreation,Park Maintenance - Grounds,25,4.5,37,49.0,66
+Austin Development Services,DSD - Short Term Rental Complaint,25,4.5,37,47.0,66
+Austin Public Health,APH - Environmental Health Services - City,19,3.42,37,47.0,66
+Austin Public Health,APH - Graffiti Abatement - Public Property,16,2.88,40,49.5,66
+Austin Transportation and Public Works,TPW - Road Markings/Striping - New,10,1.8,37,46.0,55
+Austin Development Services,DSD - Graffiti Abatement - Private Property,10,1.8,37,44.5,63
+Austin Transportation and Public Works,TPW - Obstruction in Right of Way,9,1.62,38,56.0,64
+Austin Transportation and Public Works,TPW - Speed Management,9,1.62,38,54.0,56
+Austin Parks and Recreation,Park Maintenance - Grounds Plumbing Issues,7,1.26,38,43.0,63
+Austin Transportation and Public Works,TPW - Pedestrian Crossing New/Modify,6,1.08,38,40.5,63
+Austin Energy,AE Street Light Issue - Address,6,1.08,37,47.5,65

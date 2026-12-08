@@ -1,0 +1,13 @@
+department,total_requests,open_backlog,share_of_open_backlog_pct,sla_72h_compliance_pct,sla_72h_breaches,median_hours,p90_hours
+Austin Police,717,64.0,11.53,20.22,572.0,208.2,665.7
+Austin Parks and Recreation,528,39.0,7.03,40.15,316.0,95.5,391.1
+Austin Public Health,214,37.0,6.67,48.13,111.0,48.1,477.4
+Austin Development Services,2556,281.0,50.63,52.15,1223.0,47.8,473.2
+Austin Resource Recovery,6008,0.0,0.0,71.69,1701.0,29.6,171.6
+Austin Financial Services,83,0.0,0.0,72.29,23.0,20.1,177.2
+Austin Watershed Protection,443,0.0,0.0,74.27,114.0,26.7,121.2
+Austin Water,249,1.0,0.18,77.91,55.0,19.2,164.8
+Austin Animal Services,2464,0.0,0.0,81.13,465.0,23.2,140.6
+Austin Transportation and Public Works,6930,126.0,22.7,81.65,1272.0,3.8,143.6
+Austin Energy,448,7.0,1.26,81.92,81.0,19.0,105.6
+311-E-Comm,735,0.0,0.0,100.0,0.0,0.4,8.1

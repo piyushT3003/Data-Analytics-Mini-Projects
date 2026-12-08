@@ -1,0 +1,2 @@
+total_raw_requests,unique_sr_numbers,duplicate_requests,duplicate_rate_pct,open_or_unclosed_rows,invalid_closed_before_created,missing_council_district,min_created_date,max_created_date,snapshot_date
+22013,22013,603.0,2.74,577.0,0.0,603.0,2026-10-01,2026-10-31,2026-12-07

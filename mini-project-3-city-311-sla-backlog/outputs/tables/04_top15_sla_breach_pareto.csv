@@ -1,0 +1,16 @@
+rank_num,sr_type,department,total_requests,open_backlog,sla_72h_breaches,breach_rate_pct,median_hours,cumulative_breach_pct
+1,DSD - Request Code Officer,Austin Development Services,1881,246.0,1080.0,57.42,73.9,18.17
+2,ARR - Bulk,Austin Resource Recovery,790,0.0,610.0,77.22,156.2,28.43
+3,APD - Vehicle Abatement Report,Austin Police,641,64.0,551.0,85.96,238.0,37.7
+4,ARR - Compost,Austin Resource Recovery,1005,0.0,359.0,35.72,54.2,43.73
+5,ARR - Garbage,Austin Resource Recovery,2057,0.0,284.0,13.81,24.3,48.51
+6,ARR - Brush,Austin Resource Recovery,318,0.0,261.0,82.08,162.5,52.9
+7,Park Maintenance - Grounds,Austin Parks and Recreation,378,25.0,218.0,57.67,90.8,56.57
+8,TPW - Tree Issue Right of Way,Austin Transportation and Public Works,330,0.0,148.0,44.85,68.2,59.06
+9,Pet Resource Center - Stray Assistance,Austin Animal Services,152,0.0,129.0,84.87,363.1,61.23
+10,Animal Protection - Loose Dog,Austin Animal Services,745,0.0,113.0,15.17,27.9,63.13
+11,TPW - Speed Management,Austin Transportation and Public Works,150,9.0,109.0,72.67,147.3,64.96
+12,TPW - Obstruction in Right of Way,Austin Transportation and Public Works,362,9.0,104.0,28.73,22.8,66.71
+13,TPW - Traffic Sign New,Austin Transportation and Public Works,116,34.0,103.0,88.79,446.7,68.44
+14,TPW - Road Markings/Striping - Maintenance,Austin Transportation and Public Works,98,53.0,97.0,98.98,1030.7,70.08
+15,TPW - Traffic Sign Maintenance,Austin Transportation and Public Works,165,1.0,87.0,52.73,85.0,71.54

@@ -1,0 +1,6 @@
+intake_channel,raw_submissions,share_of_intake_pct,duplicate_count,duplicate_rate_pct,non_dup_sla_72h_pct
+Phone,12976,58.97,361.0,2.78,70.47
+Spot311 Interface,6829,31.04,194.0,2.84,78.3
+Citizen Web Intake,1792,8.14,48.0,2.68,64.16
+Mobile Device,210,0.95,0.0,0.0,55.24
+E-Mail,197,0.9,0.0,0.0,70.05

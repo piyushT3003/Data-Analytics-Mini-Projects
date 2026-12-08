@@ -1,0 +1,2 @@
+unique_operational_requests,closed_requests,still_open_backlog,open_backlog_pct,met_sla_72h_count,breached_sla_72h_count,sla_72h_compliance_pct,median_resolution_hours,p90_resolution_hours,avg_resolution_hours
+21410,20855.0,555.0,2.59,15465.0,5945.0,72.23,22.62,218.04,81.08
