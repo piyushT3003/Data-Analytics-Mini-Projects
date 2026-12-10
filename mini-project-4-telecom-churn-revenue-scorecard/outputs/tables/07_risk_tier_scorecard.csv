@@ -1,0 +1,4 @@
+risk_tier,customers,share_of_customers_pct,churned_customers,churn_rate_pct,total_tier_mrr,churned_mrr,share_of_churned_mrr_pct
+1. High Risk,3426,48.64,1595.0,46.56,236730.3,118102.1,84.89
+2. Medium Risk,449,6.38,60.0,13.36,20563.85,2745.0,1.97
+3. Low Risk,3168,44.98,214.0,6.76,198822.45,18283.75,13.14

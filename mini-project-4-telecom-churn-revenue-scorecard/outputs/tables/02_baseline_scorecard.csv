@@ -1,0 +1,2 @@
+total_customers,retained_customers,churned_customers,churn_rate_pct,total_mrr,churned_mrr,pct_mrr_lost,annualized_arr_lost,avg_mrr_churned,avg_mrr_retained,median_tenure_churned,median_tenure_retained
+7043,5174.0,1869.0,26.54,456116.6,139130.85,30.5,1669570.2,74.44,61.27,10.0,38.0

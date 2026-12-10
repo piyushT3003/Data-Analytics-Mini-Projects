@@ -1,0 +1,16 @@
+contract,tenure_bucket,customers,churned_customers,churn_rate_pct,segment_mrr,churned_mrr
+Month-to-month,0. 0-6 Months,1413,780.0,55.2,78954.4,49681.3
+Month-to-month,1. 7-12 Months,581,244.0,42.0,37132.1,18620.15
+Month-to-month,2. 13-24 Months,737,278.0,37.72,51081.15,21980.3
+Month-to-month,3. 25-48 Months,802,264.0,32.92,60904.05,22557.0
+Month-to-month,4. 49+ Months,342,89.0,26.02,29222.45,8008.35
+One year,0. 0-6 Months,39,4.0,10.26,1066.75,214.8
+One year,1. 7-12 Months,85,9.0,10.59,3372.15,438.0
+One year,2. 13-24 Months,197,16.0,8.12,8841.1,1101.35
+One year,3. 25-48 Months,518,55.0,10.62,32093.3,4521.35
+One year,4. 49+ Months,634,82.0,12.93,50443.3,7842.95
+Two year,0. 0-6 Months,29,0.0,0.0,1046.8,0.0
+Two year,1. 7-12 Months,39,0.0,0.0,1057.55,0.0
+Two year,2. 13-24 Months,90,0.0,0.0,2907.6,0.0
+Two year,3. 25-48 Months,274,6.0,2.19,12095.95,384.15
+Two year,4. 49+ Months,1263,42.0,3.33,85897.95,3781.15

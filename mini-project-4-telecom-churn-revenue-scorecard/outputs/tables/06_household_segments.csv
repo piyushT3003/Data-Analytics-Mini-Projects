@@ -1,0 +1,9 @@
+factor,group_val,customers,churn_rate_pct,churned_mrr
+Has Dependents,No,4933,31.28,115376.5
+Has Dependents,Yes,2110,15.45,23754.35
+Has Partner,No,3641,32.96,85741.15
+Has Partner,Yes,3402,19.66,53389.7
+Paperless Billing,No,2872,16.33,29620.85
+Paperless Billing,Yes,4171,33.57,109510.0
+Senior Citizen,No,5901,23.61,100711.25
+Senior Citizen,Yes,1142,41.68,38419.6

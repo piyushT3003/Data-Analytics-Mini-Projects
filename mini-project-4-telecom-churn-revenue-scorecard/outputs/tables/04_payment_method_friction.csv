@@ -1,0 +1,5 @@
+payment_method,customers,churned_customers,churn_rate_pct,churned_mrr,share_of_churned_mrr_pct,avg_monthly_charge
+Electronic check,2365,1071.0,45.29,84288.75,60.58,76.26
+Mailed check,1612,308.0,19.11,16803.6,12.08,43.92
+Bank transfer (automatic),1544,258.0,16.71,20091.9,14.44,67.19
+Credit card (automatic),1522,232.0,15.24,17946.6,12.9,66.51

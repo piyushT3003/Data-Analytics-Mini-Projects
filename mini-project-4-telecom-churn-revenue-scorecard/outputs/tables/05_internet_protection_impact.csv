@@ -1,0 +1,8 @@
+internet_service,protection_tier,customers,churned_customers,churn_rate_pct,churned_mrr
+DSL,0 Protection Add-ons,788,279.0,35.41,12334.8
+DSL,1 Protection Add-on,908,134.0,14.76,7251.6
+DSL,2 Protection Add-ons (Security + Support),725,46.0,6.34,2942.8
+Fiber optic,0 Protection Add-ons,1765,971.0,55.01,82817.75
+Fiber optic,1 Protection Add-on,957,273.0,28.53,25915.85
+Fiber optic,2 Protection Add-ons (Security + Support),374,53.0,14.17,5566.45
+No,No Internet,1526,113.0,7.4,2301.6
