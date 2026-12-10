@@ -1,0 +1,2 @@
+total_employees,unique_employee_ids,distinct_employee_count_col,distinct_over18_col,distinct_standard_hours_col,min_age,max_age,min_monthly_income,max_monthly_income,min_years_at_company,max_years_at_company
+1470,1470,1,1,1,18,60,1009,19999,0,40

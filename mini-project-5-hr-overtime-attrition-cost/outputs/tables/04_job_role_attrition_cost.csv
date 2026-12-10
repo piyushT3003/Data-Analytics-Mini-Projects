@@ -1,0 +1,10 @@
+job_role,departments,employees,attrited,attrition_rate_pct,overtime_pct,median_monthly_income,est_replacement_cost,share_of_replacement_cost_pct
+Sales Representative,Sales,83,33.0,39.76,28.92,2579.0,468216.0,6.88
+Laboratory Technician,Research & Development,259,62.0,23.94,23.94,2886.0,1085964.0,15.95
+Human Resources,Human Resources,52,12.0,23.08,25.0,3093.0,267534.0,3.93
+Sales Executive,Sales,326,57.0,17.48,28.83,6231.0,2561238.0,37.63
+Research Scientist,Research & Development,292,47.0,16.1,33.22,2888.0,784092.0,11.52
+Manufacturing Director,Research & Development,145,10.0,6.9,26.9,6447.0,441930.0,6.49
+Healthcare Representative,Research & Development,131,9.0,6.87,28.24,6811.0,461604.0,6.78
+Manager,Human Resources / Research & Development / Sales,102,5.0,4.9,26.47,17455.0,503922.0,7.4
+Research Director,Research & Development,80,2.0,2.5,28.75,16510.0,232746.0,3.42

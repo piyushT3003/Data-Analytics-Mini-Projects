@@ -1,0 +1,7 @@
+department,over_time,employees,attrited,attrition_rate_pct,est_replacement_cost
+Human Resources,No,46,7.0,15.22,152052.0
+Human Resources,Yes,17,5.0,29.41,115482.0
+Research & Development,No,690,59.0,8.55,1571340.0
+Research & Development,Yes,271,74.0,27.31,1706904.0
+Sales,No,318,44.0,13.84,1510158.0
+Sales,Yes,128,48.0,37.5,1751310.0
