@@ -1,0 +1,6 @@
+lateness_bucket,orders,share_of_orders_pct,avg_review_score,pct_1_to_2_star_reviews,median_seller_days,median_carrier_days
+0. On Time / Early,87965,91.99,4.29,9.18,1.75,6.92
+1. 1-2 Days Late,2098,2.19,3.92,15.2,2.84,16.35
+2. 3-5 Days Late,1468,1.54,2.81,46.19,3.1,20.79
+3. 6-10 Days Late,1859,1.94,1.89,73.8,3.13,25.18
+4. 11+ Days Late,2232,2.33,1.7,79.12,2.99,37.79

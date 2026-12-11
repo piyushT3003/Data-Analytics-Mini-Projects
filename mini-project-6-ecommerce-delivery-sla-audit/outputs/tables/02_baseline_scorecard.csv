@@ -1,0 +1,2 @@
+clean_delivered_orders,on_time_orders,late_orders,on_time_sla_pct,late_rate_pct,median_delivery_days,p90_delivery_days,median_promised_days,median_seller_handling_days,median_carrier_transit_days,seller_cutoff_miss_pct,avg_review_ontime,avg_review_late
+96267,88445.0,7822.0,91.87,8.13,10.23,23.11,23.23,1.82,7.1,9.04,4.29,2.57

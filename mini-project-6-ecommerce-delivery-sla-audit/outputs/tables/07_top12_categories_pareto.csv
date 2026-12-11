@@ -1,0 +1,13 @@
+rank_num,primary_category,orders,late_orders,late_rate_pct,seller_cutoff_miss_pct,median_seller_days,cumulative_late_pct
+1,bed_bath_table,9144,811.0,8.87,7.95,1.88,10.37
+2,health_beauty,8592,774.0,9.01,8.88,1.7,20.26
+3,sports_leisure,7477,584.0,7.81,6.86,1.5,27.73
+4,furniture_decor,6191,531.0,8.58,11.78,2.16,34.52
+5,computers_accessories,6489,503.0,7.75,10.22,1.92,40.95
+6,watches_gifts,5460,468.0,8.57,7.0,1.65,46.93
+7,housewares,5678,398.0,7.01,9.3,1.71,52.02
+8,telephony,4071,348.0,8.55,9.65,2.29,56.47
+9,auto,3775,327.0,8.66,7.34,1.53,60.65
+10,toys,3770,284.0,7.53,9.15,1.48,64.28
+11,garden_tools,3405,273.0,8.02,7.02,2.06,67.77
+12,baby,2759,258.0,9.35,10.8,1.73,71.07

@@ -1,0 +1,2 @@
+total_raw_orders,delivered_orders,delivered_missing_timestamps,carrier_before_purchase_rows,customer_before_carrier_rows,multi_review_orders,multi_seller_orders,min_order_date,max_order_date
+99441,96478,23,165,23,547,1278,2016-09-15,2018-08-29
