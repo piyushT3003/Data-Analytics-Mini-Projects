@@ -1,0 +1,2 @@
+scheduled_flights,completed_flights,cancelled_flights,cancellation_rate_pct,diverted_flights,arr_delayed15_flights,arr_delay15_rate_pct,median_arr_delay_min,p90_arr_delay_min,median_taxi_out_min,p90_taxi_out_min,total_attributed_delay_min
+582304,571924.0,9001.0,1.55,1379.0,153113.0,26.77,-3.0,59.0,16.0,32.0,11487455.0

@@ -1,0 +1,2 @@
+total_scheduled_flights,cancelled_flights,diverted_flights,completed_flights,completed_null_arr_delay,delayed15_null_causes,unique_airlines,unique_origin_airports,min_flight_date,max_flight_date
+582304,9001.0,1379.0,571924.0,0.0,0.0,14,343,2025-12-01,2025-12-31

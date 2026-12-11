@@ -1,0 +1,6 @@
+delay_cause,total_delay_minutes,total_delay_hours,share_of_delay_minutes_pct
+Late Aircraft (Cascading),4716435.0,78607.0,41.06
+Carrier (Crew / Maint.),3827986.0,63800.0,33.32
+NAS (Air Traffic / Volume),2194699.0,36578.0,19.11
+Extreme Weather,730591.0,12177.0,6.36
+Security,17744.0,296.0,0.15

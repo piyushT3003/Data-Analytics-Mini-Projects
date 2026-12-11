@@ -1,0 +1,16 @@
+origin,origin_city,scheduled_departures,cancellation_rate_pct,dep_delay15_rate_pct,arr_delay15_rate_pct,median_taxi_out_min,p90_taxi_out_min,avg_nas_delay_min
+ORD,"Chicago, IL",27790,2.53,35.26,38.99,25.0,54.0,7.61
+DEN,"Denver, CO",26026,0.64,27.64,25.74,17.0,30.0,2.97
+DFW,"Dallas/Fort Worth, TX",25770,0.62,30.48,28.25,17.0,26.0,2.03
+ATL,"Atlanta, GA",25764,2.38,27.57,26.83,15.0,24.0,3.06
+PHX,"Phoenix, AZ",17689,0.5,23.99,21.6,15.0,25.0,1.64
+LAX,"Los Angeles, CA",16050,0.88,24.0,22.34,17.0,29.0,2.65
+CLT,"Charlotte, NC",14975,0.82,27.67,26.67,18.0,30.0,2.35
+LAS,"Las Vegas, NV",14547,0.6,24.98,20.09,15.0,22.0,1.79
+MCO,"Orlando, FL",14287,1.36,30.03,28.27,17.0,26.0,3.56
+SEA,"Seattle, WA",13023,1.02,27.27,25.96,21.0,35.0,3.06
+SFO,"San Francisco, CA",11975,1.07,25.3,23.65,19.0,31.0,3.43
+LGA,"New York, NY",11361,4.81,31.84,37.77,21.0,44.0,7.14
+DCA,"Washington, DC",11308,2.28,30.97,33.21,19.0,35.0,4.78
+BOS,"Boston, MA",11248,1.69,27.05,31.34,19.0,36.0,6.59
+EWR,"Newark, NJ",10652,2.63,27.19,29.53,22.0,39.0,5.65
