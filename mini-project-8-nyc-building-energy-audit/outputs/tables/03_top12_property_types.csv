@@ -1,0 +1,13 @@
+property_type,buildings,total_gfa_million_sqft,median_site_eui,p90_site_eui,median_ghg_kg_sqft,median_energy_star,total_ghg_tons,excess_ghg_tons,share_of_city_excess_ghg_pct
+Multifamily Housing,20668,2383.9,74.4,115.4,5.03,70.0,12993857.0,2602863.0,47.76
+Office,2262,533.8,59.6,103.4,5.39,79.0,3379751.0,796234.0,14.61
+K-12 School,1948,211.2,64.6,94.8,5.01,66.0,1111890.0,165195.0,3.03
+Hotel,707,90.8,90.8,148.6,7.68,51.0,749436.0,129410.0,2.37
+Non-Refrigerated Warehouse,459,45.5,33.0,75.1,2.54,63.0,140639.0,46930.0,0.86
+Mixed Use Property,387,107.2,78.9,177.9,6.56,68.0,948669.0,334801.0,6.14
+Manufacturing/Industrial Plant,320,34.1,48.2,158.8,3.72,,197495.0,98563.0,1.81
+Retail Store,300,33.1,63.6,122.2,5.57,73.0,197839.0,44846.0,0.82
+Self-Storage Facility,285,30.0,12.1,33.1,1.18,,42065.0,13612.0,0.25
+Other - Recreation,230,3.5,171.3,412.6,11.87,,59522.0,22892.0,0.42
+College/University,209,46.8,73.2,142.8,6.16,,401901.0,142403.0,2.61
+Worship Facility,205,9.8,56.9,117.5,4.34,35.0,47970.0,13826.0,0.25

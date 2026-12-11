@@ -1,0 +1,21 @@
+property_id,property_name,borough,property_type,gfa_sqft,site_eui,peer_median_eui,eui_vs_peer_x,energy_star_score,total_ghg_tons,excess_ghg_tons
+4972273,Franklin Plaza 1656,Manhattan,Multifamily Housing,1838700.0,649.7,74.4,8.73,1.0,77596.0,68344.0
+2787046,Mount Sinai Hospital Main Campus,Unmapped,Mixed Use Property,5239559.0,252.1,78.9,3.2,,96821.0,62434.0
+7728389,Spring Creek Towers,Brooklyn,Multifamily Housing,9267653.0,218.8,74.4,2.94,1.0,90015.0,43383.0
+12423723,Columbia University Main Campus,Unmapped,College/University,7048191.0,165.8,73.2,2.27,,83718.0,40300.0
+12423354,Annenberg,Manhattan,Laboratory,1119997.0,819.7,226.7,3.62,,61604.0,38508.0
+7536925,111 Eighth Avenue,Manhattan,Office,2473649.0,197.7,59.6,3.32,,51501.0,38156.0
+36314550,AECOM Campus,Bronx,Mixed Use Property,3154265.0,276.4,78.9,3.5,,57363.0,36661.0
+3616399,NYU: Washington Square CoGen Campus,Manhattan,Mixed Use Property,7951751.0,183.3,78.9,2.32,,84412.0,32224.0
+2364110,Rockefeller Center (All Bldgs),Manhattan,Office,7924514.0,94.8,59.6,1.59,,73979.0,31229.0
+4926122,MSKCC - Super Campus -(Main Campus / Schwartz / RRL/ ZRC ),Manhattan,Mixed Use Property,2464264.0,227.0,78.9,2.88,,47098.0,30925.0
+31808567,Rochdale Village - Campus,Queens,Multifamily Housing,7898975.0,163.3,74.4,2.19,11.0,68675.0,28930.0
+12057180,388 Greenwich - HQ,Unmapped,Financial Office,2356641.0,240.1,73.8,3.25,85.0,40244.0,22828.0
+2364104,30 Rockefeller Plaza (Bld 1 &amp; 9),Manhattan,Office,2880739.0,109.5,59.6,1.84,16.0,35816.0,20275.0
+60421194,CIG  MMA_4427_Metropolitan Museum of Art,Manhattan,Museum,2153282.0,200.9,95.7,2.1,,37570.0,19480.0
+4452255,LL84 NYU Langone Health - Main Campus,Manhattan,Hospital (General Medical & Surgical),3532083.0,368.7,225.0,1.64,,81831.0,19386.0
+58350893,Hudson Yards Cogen Campus,Manhattan,Mixed Use Property,8052330.0,147.3,78.9,1.87,,72029.0,19181.0
+21354537,"H+H_4318_Kings County Hospital: Buildings A, B, C",Brooklyn,Hospital (General Medical & Surgical),658920.0,834.9,225.0,3.71,2.0,29497.0,17848.0
+33910499,Benchmarking Group - 218,Bronx,Other - Public Services,457900.0,493.3,60.7,8.13,,19974.0,17709.0
+33910501,DEP_9921_Croton Water Treatment Plant,Bronx,Other - Public Services,456500.0,494.1,60.7,8.14,,19947.0,17688.0
+28400,NYP Columbia (West Campus),Unmapped,Hospital (General Medical & Surgical),5178647.0,294.2,225.0,1.31,,108886.0,17331.0

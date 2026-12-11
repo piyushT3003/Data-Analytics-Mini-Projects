@@ -1,0 +1,6 @@
+borough,buildings,total_gfa_million_sqft,median_site_eui,median_ghg_kg_sqft,median_energy_star,pct_underperforming_lt50,total_ghg_tons,excess_ghg_tons
+Manhattan,10470,1739.3,71.6,5.49,71.0,30.12,11868496.0,2718440.0
+Brooklyn,7876,784.8,68.3,4.68,72.0,26.89,4301556.0,826280.0
+Queens,5294,626.7,71.4,4.85,72.0,28.15,3558440.0,679457.0
+Bronx,5566,539.2,81.0,5.55,62.0,37.85,3411710.0,853994.0
+Staten Island,647,70.9,65.9,4.82,77.0,23.64,428309.0,76519.0

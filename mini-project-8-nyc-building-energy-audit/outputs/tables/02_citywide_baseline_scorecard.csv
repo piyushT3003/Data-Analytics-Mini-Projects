@@ -1,0 +1,2 @@
+clean_buildings,total_floor_area_billion_sqft,total_site_energy_tbtu,total_ghg_metric_tons,median_site_eui,median_ghg_intensity_kg_sqft,median_energy_star_score,pct_rated_underperforming_lt50,total_excess_ghg_above_peer_median,excess_ghg_share_of_total_pct
+30981,3.942,0.33,24824049.0,72.4,5.15,70.0,30.45,5449544.0,21.95
